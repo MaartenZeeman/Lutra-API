@@ -1,5 +1,9 @@
 # Changelog
 
+## 22 December 2026
+
+- Fixed the Vue frontend failing to start in Aspire on case-sensitive file systems by correcting the sibling repository path from `lutra-Vue` to `Lutra-Vue`. Updated the Aspire SDK and packages to 13.6.5 to resolve their known dependency vulnerabilities and keep the build warning-free.
+
 ## 19 October 2026
 
 - Added `.github/workflows/docker-publish.yml`, which builds `Lutra/Lutra.API/Dockerfile` for `linux/arm64` (Raspberry Pi) on a native arm64 runner and pushes the image to the GitHub Container Registry as `ghcr.io/<owner>/<repo>`. The image is tagged per branch, tag, semver, commit SHA, and `latest` on the default branch, authenticates with the built-in `GITHUB_TOKEN`, and uses the GitHub Actions build cache.
